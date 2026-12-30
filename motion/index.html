@@ -1,0 +1,34 @@
+<!doctype html><html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>TrueHand · 人体运动模拟</title>
+<link rel="icon" href="../assets/mark.svg"><link rel="stylesheet" href="style.css">
+</head><body>
+<main>
+<canvas id="stage" aria-label="三维人体模型。拖动旋转，滚轮缩放，双击重置视角。"></canvas>
+<header><a href="../" title="返回首页">人体运动模拟</a><small>TrueHand</small></header>
+<div id="metrics"><span>帧率<b id="fps">—</b></span><span>计算<b id="cpu">—</b>峰值耗时</span><span>绘制<b id="gpu">—</b>提交耗时</span></div>
+<div id="loading">正在加载人体模型…</div>
+<p id="caption">拖动旋转 · 滚轮缩放 · 双击复位<br>可选左手、右手或双手</p>
+<div id="dock"><button id="music" aria-label="背景音乐" aria-pressed="false" title="播放或暂停原创配乐">♫</button><audio id="score" src="score.m4a" preload="none" loop></audio>
+<button id="pause" title="暂停或继续动作" aria-label="暂停" aria-pressed="false">Ⅱ</button><button id="half" title="半速播放" aria-pressed="false">1/2</button><button id="light" title="切换棚拍灯光" aria-pressed="false"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 1v4m0 14v4M1 12h4m14 0h4M4 4l3 3m10 10 3 3M4 20l3-3M17 7l3-3"/></svg></button>
+</div>
+<div id="layers"><button id="muscleView">肌肉</button><button id="boneView">骨骼</button></div>
+</main>
+<aside>
+<section><h2>移动</h2><div id="go" class="row"></div><div id="sway"></div></section>
+<section><h2>动作</h2><div id="moves" class="row"></div><div id="weights" class="row" hidden></div></section>
+<section><h2>双手 <span id="handStatus"></span></h2><div id="hands" class="row"></div><details id="fine"><summary>手势与手指控制</summary><div id="handPanel"></div></details></section>
+<section><h2>视角</h2><div id="camera" class="row"></div><div id="angles" class="row six"></div><div id="parts" class="row"></div><div id="legs" class="row four"></div></section>
+<section id="dynamics">
+<h2>胸部软组织</h2>
+<div class="row"><button id="physics" aria-pressed="true">动态模拟</button><button id="watch">躯干特写</button><button id="settleChest">复位</button></div>
+<div id="chest"></div>
+<canvas id="trace" width="584" height="152" aria-label="近四秒左右两侧上下位移曲线"></canvas>
+<div class="readout"><span>上下位移</span><span id="excursion">左 0.0　右 0.0 毫米</span></div>
+<details><summary>模拟说明</summary><p>选择跑步或跳跃，观察左右两侧相对胸廓的上下位移。增大柔顺度会减弱支撑，增大阻尼会让运动更快平息。</p><p>数值来自成年人体运动模型，供动画对比使用，不代表真人测量结果。</p></details>
+</section>
+<section><h2>身体</h2><div id="bodyControls"></div><details><summary>分部位调节</summary><div id="region"></div></details></section>
+<footer><a href="../app/#Spin">仿真手工作台 ↗</a> <a href="credits.html">素材来源与许可</a></footer>
+</aside>
+<script src="scene.js" defer></script>
+</body></html>

@@ -1,0 +1,58 @@
+*{box-sizing:border-box}
+:root{--ink:#221e1d;--panel:336px;--line:1px solid #41332833}
+body{margin:0;background:radial-gradient(ellipse 63% 86% at 39% 48%,#e2dbd2 0,#d4ccc3 48%,#b2aca5 100%);color:var(--ink);font:14px/1.23 "PingFang SC","Microsoft YaHei",system-ui,sans-serif;overflow:hidden;height:100dvh;display:flex}
+main{position:relative;flex:1;min-width:0}
+canvas{display:block;width:100%;height:100%;touch-action:none;cursor:grab}
+canvas:active{cursor:grabbing}
+header{position:absolute;left:20px;top:17px;font-size:31px;letter-spacing:.01em;font-weight:650}
+a{color:inherit}header a{text-decoration:none}small{font-size:13px;font-weight:500;letter-spacing:.1px;margin-left:10px}
+#loading{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);text-align:center;pointer-events:none;font-size:15px}
+#caption{position:absolute;bottom:7px;left:20px;font-size:12px;margin:0;line-height:1.45;pointer-events:none}
+#metrics{position:absolute;top:18px;right:18px;display:flex;gap:16px;font-size:11px;font-variant-numeric:tabular-nums}
+#metrics b{display:block;font-size:13px;font-weight:500;margin:3px 0}
+aside{width:var(--panel);flex:none;overflow-y:auto;border-left:1px solid #fff7;padding:16px 15px 24px;background:#d6d0ca73;scrollbar-width:thin;scrollbar-color:#8e847a70 transparent;overscroll-behavior:contain}
+section{margin-bottom:20px}section:first-child{margin-bottom:28px}
+h2{font-size:14px;line-height:18px;margin:0 0 5px;font-weight:600}
+#handStatus{float:right;letter-spacing:.3px;font-size:11px;font-weight:500;opacity:.7}
+button{border:var(--line);background:#fff5;border-radius:40px;font-weight:500;line-height:1.1;font-family:inherit;font-size:14px;color:inherit;cursor:pointer;padding:0 4px;min-height:44px;transition:background .15s}
+button:hover{background:#ffffff80}
+button[aria-pressed=true]{background:#211c1a;color:#fff}
+.row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-bottom:6px}
+.four{grid-template-columns:repeat(4,minmax(0,1fr))}.six{grid-template-columns:repeat(6,minmax(0,1fr))}
+.six button{font-size:13px}.row button{min-width:0}
+#dock,#layers{position:absolute;display:flex;right:12px;bottom:10px;gap:5px}
+#layers button{border:none;padding:0 13px;min-height:33px;font-size:12px;backdrop-filter:blur(15px)}
+#dock{flex-direction:column;bottom:56px;gap:0;border-radius:24px;overflow:hidden;backdrop-filter:blur(16px)}
+#dock button{border:none;border-radius:0;width:44px}#dock button+button{border-top:1px solid #0002}
+svg{width:21px;stroke:currentColor;stroke-width:1.8;fill:none;vertical-align:middle}
+#pause{font-size:19px}
+label{display:flex;gap:9px;align-items:center;min-height:34px;font-size:12px;margin:3px 0}
+label strong{font-weight:500;font-size:14px;margin-right:5px}
+label output{min-width:39px;text-align:right}
+input{flex:1;min-width:0;margin:0;accent-color:#241f1d;cursor:pointer}
+details{border-top:var(--line);margin-top:11px}summary{padding:12px 0 4px;cursor:pointer;font-size:13px}
+#fine{margin-top:8px}#fine summary{padding-top:8px}
+#bodyControls>div,#region>div{margin:8px 0}
+footer{display:flex;gap:24px;font-size:12px;margin:32px 0 8px}
+body.cool{background:radial-gradient(ellipse 61% 82% at 39% 50%,#e8ebed,#a5b1ba)}
+@media(max-width:1060px){:root{--panel:305px}#metrics{display:none}header{font-size:24px}.six button{font-size:12px;padding:0}}
+@media(max-width:740px) and (orientation:portrait){
+ body{flex-direction:column;background-position:0 0;background-size:100% 76%}
+ main{height:60dvh;flex:none}aside{width:100%;flex:1;border-left:none;border-top:1px solid #fff9;padding:12px;background:#cbc5bf}
+ header{font-size:22px;top:11px;left:13px}small{font-size:11px}#caption{font-size:10px;left:11px}
+ #dock{right:8px;bottom:47px}#dock button{width:36px;min-height:37px}
+ #layers{right:8px;bottom:9px}#layers button{min-height:29px;font-size:11px}
+ section,section:first-child{margin-bottom:14px}button{min-height:38px;font-size:13px}
+}
+@media(max-height:550px) and (orientation:landscape){:root{--panel:274px}header{font-size:18px;left:10px;top:10px}small{font-size:11px}button{font-size:12px;min-height:36px}aside{padding:9px}#caption{display:none}}
+
+[hidden]{display:none!important}#music{font-size:21px}#weights button{min-height:30px}
+
+@media(pointer:coarse){#caption{font-size:0}#caption::after{content:"拖动旋转 · 双指缩放";font-size:11px}}
+@media(max-width:370px){.six button{font-size:11px}}
+
+.readout{display:flex;justify-content:space-between;font-size:12px;line-height:26px;font-variant-numeric:tabular-nums}
+details p{font-size:13px;line-height:1.7;margin:8px 0}
+
+#trace{width:100%;height:76px;cursor:default;background:#fff3;border:var(--line);border-radius:10px;touch-action:auto}
+#chest output{font-variant-numeric:tabular-nums}

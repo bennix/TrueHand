@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="../assets/mark.svg"><title>人体运动模拟 · 素材来源与许可</title>
+<style>
+body{max-width:720px;margin:5vh auto;padding:0 6vw 60px;background:#ece7e0;color:#211e1c;font:16px/1.85 "PingFang SC","Microsoft YaHei",system-ui,sans-serif}
+a{color:#4c392d;text-underline-offset:4px}h1{font-size:clamp(26px,5vw,38px)}h2{font-size:20px;margin-top:2em;border-top:1px solid #33261e38;padding-top:1.2em}li{margin:.6em 0}small{color:#61564f}
+</style></head><body>
+<a href="./">← 返回人体运动模拟</a>
+<h1>素材来源与许可</h1>
+<p>TrueHand 的全身运动演示参考了 <a href="https://human-in-motion.ai/">Human in Motion</a> 的操作方式与视觉布局。这里使用独立实现的动作、虚构成年运动员、运动服与原创配乐，和参考网站没有隶属关系。</p>
+<h2>人物、双手与渲染</h2>
+<ul>
+<li>人物基于 <a href="https://static.makehumancommunity.org/about/license.html">MakeHuman 社区核心资产</a>（CC0），经体型调整、服装裁剪、发型修改、骨架重新绑定及腕部裁切。感谢 Manuel Bastioni、Thomas Larsson 及社区贡献者。</li>
+<li>双手基于 <a href="https://studio.blender.org/characters/human-base-meshes/">Blender Studio 人体基础网格</a>（CC0）。TrueHand 增加指骨、皮肤材质、形变校正、左右手适配与握持道具。</li>
+<li>转笔基于 <a href="https://github.com/Trinkle23897/beating-neural-nets/tree/main/unitree">Jiayi Weng 的控制策略</a>和 <a href="https://github.com/unitreerobotics/unitree_dex5s_pen_spin">Unitree Dex5-S</a> 的仿真结果，在人体骨架上重新拟合。抓握与转笔使用预先求解的轨迹。</li>
+<li>渲染使用 Three.js（<a href="../THIRD_PARTY.txt">MIT 许可原文</a>）。背景音乐为 TrueHand 原创器乐配乐，默认关闭。</li>
+</ul>
+<h2>肌肉与骨骼</h2>
+<p>解剖模型来自 <a href="https://human-in-motion.ai/terms.html">Human in Motion 开放的素材</a>，源自 <a href="https://github.com/Charleeh/ecorche">Écorché</a>，采用 <a href="https://creativecommons.org/licenses/by-sa/4.0/">知识共享署名－相同方式共享 4.0 国际许可</a>。底层素材包括 BodyParts3D（© The Database Center for Life Science，<a href="https://creativecommons.org/licenses/by/4.0/">署名 4.0</a>，腕三角骨采用<a href="https://creativecommons.org/licenses/by-sa/2.1/jp/">署名－相同方式共享 2.1 日本</a>）与 Gauthier Kervyn 的 Z-Anatomy（署名－相同方式共享 4.0）。</p>
+<p>本站对开放的形状进行镜像、姿势与比例调整、各关节及指骨绑定和网页格式转换。修改后的解剖模型沿用原许可，共享时请保留署名与修改说明。<a href="anatomy-license.txt">原始许可说明</a> · <a href="anatomy.bin" download>模型数据</a> · <a href="anatomy.json" download>数据索引</a></p>
+<h2>胸部软组织动力学</h2>
+<p>运动学处理参考了 <a href="https://openoppai.com/">OpenOPPAI</a> 的基座激振、阻尼与近似体积保持示例（© 2026 NyxYujin，<a href="openoppai-license.txt">MIT 许可原文</a>）。网页移植了 <a href="https://github.com/mino-minomushi/NatuPy">NatuPy 0.1.0</a> 的成人运动支撑模型及参数（© 2026 るー，<a href="natupy-license.txt">MIT 许可原文</a>）。</p>
+<p>胸廓的位置和转动提供输入。每侧用五个耦合自由度、十二条单向约束计算十九个表面点的位移。皮肤和衣料共用表面位移场。界面显示左右参考点相对胸廓的上下位移，含呼吸与安全限幅。切换「动态模拟」可比较效果。</p>
+<p>这些参数来自仿真拟合，未针对真人或这套运动服做实测验证。身体各部位的回弹、肌肉外形与负重效果用于动画展示，不能用于诊断、服装性能评定或训练建议。</p>
+<a href="./">返回模拟</a>
+</body></html>

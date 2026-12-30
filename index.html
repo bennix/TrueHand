@@ -5,23 +5,23 @@
 <meta name="theme-color" content="#091519"><meta name="description" content="在浏览器里独立控制五指和手腕，近看指腹如何捏起直径 5 毫米的小珠。">
 <link rel="icon" href="assets/mark.svg">
 <link rel="preload" as="image" href="assets/pearl.webp">
-<link rel="stylesheet" href="style.css?v=spin1">
+<link rel="stylesheet" href="style.css?v=motion2">
 </head><body>
 <svg class="defs" xmlns="http://www.w3.org/2000/svg"><symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol></svg>
 <main>
 <section class="hero" id="top">
 <header>
 <a class="brand" href="#top"><img src="assets/mark.svg" alt="">TrueHand</a>
-<nav><a class="spin-link" href="app/#Spin">体验转笔 <svg class="up"><use href="#arrow"/></svg></a><a href="#details">模型细节</a><a href="#guide">操作指南</a><a href="https://github.com/bennix/TrueHand">GitHub <svg class="up"><use href="#arrow"/></svg></a></nav>
+<nav><a class="motion-link" href="motion/">数字人 <svg class="up"><use href="#arrow"/></svg></a><a class="spin-link" href="app/#Spin">体验转笔 <svg class="up"><use href="#arrow"/></svg></a><a href="#details">模型细节</a><a href="#guide">操作指南</a><a href="https://github.com/bennix/TrueHand">代码仓库 <svg class="up"><use href="#arrow"/></svg></a></nav>
 </header>
 <div class="art">
 <img id="subject" src="assets/pearl.webp" alt="拇指和食指捏住一颗青绿色小珠" fetchpriority="high">
 <svg id="callout" viewBox="0 0 1000 1000" aria-hidden="true">
 <circle cx="409" cy="508" r="29"/><path d="M388 529l-75 75h-99"/><circle class="dot" cx="214" cy="604" r="3"/>
-<text x="209" y="646">Ø 5 mm</text></svg>
+<text x="209" y="646">直径 5 毫米</text></svg>
 </div>
 <div class="intro">
-<div class="eyebrow">Interactive 3D Hand</div>
+<div class="eyebrow">交互式仿真手</div>
 <h1>TrueHand<span>.</span></h1>
 <p>一只可以亲手操控的 3D 仿真手。<br>从五指舒展，到捏起一颗 5 毫米的小珠。</p>
 <div class="actions">
@@ -36,7 +36,7 @@
 </div>
 </section>
 <section class="block" id="details">
-<div class="eyebrow">Surface &amp; contact</div>
+<div class="eyebrow">皮肤与触感</div>
 <h2>近看一只手</h2>
 <div class="pair">
 <article><img loading="lazy" src="assets/skin.webp" alt="侧光下手背的青筋与关节褶皱" width="1440" height="960">
@@ -45,12 +45,12 @@
 <h3>看指腹如何贴住小珠</h3><p>切到指尖视角，慢慢拖动握合滑杆。接触时指腹微微压平，松开后恢复原形。</p></article>
 </div></section>
 <section id="guide" class="block guide">
-<div><div class="eyebrow">Quick start</div><h2>试着动动手指</h2><a class="primary" href="app/#demo">连续演示 <svg><use href="#arrow"/></svg></a></div>
+<div><div class="eyebrow">操作指南</div><h2>试着动动手指</h2><a class="primary" href="app/#demo">连续演示 <svg><use href="#arrow"/></svg></a></div>
 <ol><li><h3>调整手势</h3><p>选择六种预设之一，再拖动各指的滑杆。手机上点右上角的调节图标展开面板。</p></li>
 <li><h3>换个角度</h3><p>拖动旋转，滚轮或双指缩放。点「手背」「掌心」「指尖」切换视角。</p></li>
 <li><h3>拿起小物件</h3><p>选择小珠、硬币或细笔，观察两指捏合与三指握持。点「松开」将物件放回。</p></li>
 <li><h3><a class="spin-link" href="app/#Spin">指间转笔 <svg class="up"><use href="#arrow"/></svg></a></h3><p>看五指接力拨动笔杆。选择 0.25 倍速，或拖动进度条，观察拇指和小指在什么时候接住笔。</p></li></ol>
 </section></main>
-<footer><a href="#top" class="brand"><img src="assets/mark.svg" alt="">TrueHand</a><a href="TrueHand-30s.mp4" download>下载动画</a><a href="https://github.com/bennix/TrueHand">GitHub <svg class="up"><use href="#arrow"/></svg></a></footer>
+<footer><a href="#top" class="brand"><img src="assets/mark.svg" alt="">TrueHand</a><a href="TrueHand-30s.mp4" download>下载动画</a><a href="https://github.com/bennix/TrueHand">代码仓库 <svg class="up"><use href="#arrow"/></svg></a></footer>
 <dialog aria-label="TrueHand 30 秒动画"><button id="close" aria-label="关闭动画">×</button><video controls playsinline preload="none" src="TrueHand-30s.mp4"></video></dialog>
 <script src="landing.js"></script></body></html>

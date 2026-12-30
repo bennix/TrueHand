@@ -89,3 +89,7 @@ footer{gap:16px;font-size:13px}footer .brand{font-size:17px}footer .brand img{wi
 @media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}*{transition:none!important}}
 
 @media(min-width:761px){.art{top:auto;bottom:-2px;transform:none;right:-4vw}}
+
+.motion-link{color:var(--ice)}
+@media(max-width:760px){nav{gap:14px}nav .motion-link{display:inline!important;font-size:14px}nav a:last-child{display:none}}
+@media(max-width:365px){nav .up{display:none}nav{gap:10px}}
