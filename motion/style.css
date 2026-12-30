@@ -56,3 +56,10 @@ details p{font-size:13px;line-height:1.7;margin:8px 0}
 
 #trace{width:100%;height:76px;cursor:default;background:#fff3;border:var(--line);border-radius:10px;touch-action:auto}
 #chest output{font-variant-numeric:tabular-nums}
+
+#phase{float:right;font-size:12px;font-weight:500}
+#routeSettings{margin-top:10px}
+#routeSettings strong{min-width:44px;font-size:13px;font-weight:500}
+#routeSettings input{min-width:0}
+#amount,#replay{width:63px;text-align:center;font-variant-numeric:tabular-nums}
+#replay{min-height:30px;font-size:12px}

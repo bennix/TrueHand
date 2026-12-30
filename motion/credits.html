@@ -16,6 +16,9 @@ a{color:#4c392d;text-underline-offset:4px}h1{font-size:clamp(26px,5vw,38px)}h2{f
 <li>转笔基于 <a href="https://github.com/Trinkle23897/beating-neural-nets/tree/main/unitree">Jiayi Weng 的控制策略</a>和 <a href="https://github.com/unitreerobotics/unitree_dex5s_pen_spin">Unitree Dex5-S</a> 的仿真结果，在人体骨架上重新拟合。抓握与转笔使用预先求解的轨迹。</li>
 <li>渲染使用 Three.js（<a href="../THIRD_PARTY.txt">MIT 许可原文</a>）。背景音乐为 TrueHand 原创器乐配乐，默认关闭。</li>
 </ul>
+<h2>地形训练</h2>
+<p>地形和动作在浏览器中实时计算。脚掌的落点由坡面、台阶和障碍的尺寸决定，髋、膝、踝由逆向运动学驱动。跳栏采用抛物线和收腿轨迹，翻箱结合双手支撑约束与分阶段动作。可以拖动进度条检查接触，再按播放继续。</p>
+<p>设计时参考了 <a href="https://github.com/sreyafrancis/PFNN">PFNN</a> 的步态相位与环境输入、<a href="https://github.com/amathislab/terra">TERRA</a> 的支撑面思路及 <a href="https://github.com/zongmianli/Parkour-dataset">LAAS 跑酷数据集</a>的手足接触描述。动作独立编写，未载入上述项目的模型权重或动捕片段。模拟适用于内置地形，不计算真实受力。</p>
 <h2>肌肉与骨骼</h2>
 <p>解剖模型来自 <a href="https://human-in-motion.ai/terms.html">Human in Motion 开放的素材</a>，源自 <a href="https://github.com/Charleeh/ecorche">Écorché</a>，采用 <a href="https://creativecommons.org/licenses/by-sa/4.0/">知识共享署名－相同方式共享 4.0 国际许可</a>。底层素材包括 BodyParts3D（© The Database Center for Life Science，<a href="https://creativecommons.org/licenses/by/4.0/">署名 4.0</a>，腕三角骨采用<a href="https://creativecommons.org/licenses/by-sa/2.1/jp/">署名－相同方式共享 2.1 日本</a>）与 Gauthier Kervyn 的 Z-Anatomy（署名－相同方式共享 4.0）。</p>
 <p>本站对开放的形状进行镜像、姿势与比例调整、各关节及指骨绑定和网页格式转换。修改后的解剖模型沿用原许可，共享时请保留署名与修改说明。<a href="anatomy-license.txt">原始许可说明</a> · <a href="anatomy.bin" download>模型数据</a> · <a href="anatomy.json" download>数据索引</a></p>

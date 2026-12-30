@@ -1,7 +1,7 @@
 <!doctype html><html lang="zh-CN"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>TrueHand · 人体运动模拟</title>
-<link rel="icon" href="../assets/mark.svg"><link rel="stylesheet" href="style.css">
+<link rel="icon" href="../assets/mark.svg"><link rel="stylesheet" href="style.css?v=5">
 </head><body>
 <main>
 <canvas id="stage" aria-label="三维人体模型。拖动旋转，滚轮缩放，双击重置视角。"></canvas>
@@ -16,6 +16,11 @@
 </main>
 <aside>
 <section><h2>移动</h2><div id="go" class="row"></div><div id="sway"></div></section>
+<section id="field"><h2>地形训练 <span id="phase"></span></h2><div id="routes" class="row"></div>
+<div id="routeSettings" hidden>
+<label><strong id="kind"></strong><input type="range" id="difficulty" min="0" max="100" value="50"><output id="amount" for="difficulty"></output></label>
+<label><strong>进度</strong><input type="range" id="scrub" aria-label="动作进度" min="0" max="1000" value="0"><button id="replay">重播</button></label>
+</div></section>
 <section><h2>动作</h2><div id="moves" class="row"></div><div id="weights" class="row" hidden></div></section>
 <section><h2>双手 <span id="handStatus"></span></h2><div id="hands" class="row"></div><details id="fine"><summary>手势与手指控制</summary><div id="handPanel"></div></details></section>
 <section><h2>视角</h2><div id="camera" class="row"></div><div id="angles" class="row six"></div><div id="parts" class="row"></div><div id="legs" class="row four"></div></section>
@@ -30,5 +35,5 @@
 <section><h2>身体</h2><div id="bodyControls"></div><details><summary>分部位调节</summary><div id="region"></div></details></section>
 <footer><a href="../app/#Spin">仿真手工作台 ↗</a> <a href="credits.html">素材来源与许可</a></footer>
 </aside>
-<script src="scene.js?v=4" defer></script>
+<script src="scene.js?v=5" defer></script>
 </body></html>
